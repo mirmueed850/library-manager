@@ -16,7 +16,7 @@ vector<Book> books;
 void addBook()
 {
     Book b;
-    cout << "Enter book id: ";
+    cout << "Enter book id: "; //3. Search book
     cin >> b.id;
     cin.ignore();
     cout << "Enter title: ";
@@ -26,6 +26,7 @@ void addBook()
     b.available = true;
     books.push_back(b);
     cout << "Book added.\n";
+    3. Search book
 }
 
 void displayBooks()
@@ -48,7 +49,7 @@ int main()
     do
     {
         searchBook()
-        cout << "\n=== Library Manager ===\n";
+        cout << "\n=== Library Manager: Search ===\n";
         cout << "1. Add book\n";
         cout << "2. Display books\n";
         cout << "0. Exit\n";
