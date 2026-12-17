@@ -4,7 +4,7 @@
 using namespace std;
 
 struct Book
-{
+{     
     int id;
     string title;
     string author;
@@ -47,6 +47,7 @@ int main()
     int choice = -1;
     do
     {
+        searchBook()
         cout << "\n=== Library Manager ===\n";
         cout << "1. Add book\n";
         cout << "2. Display books\n";
